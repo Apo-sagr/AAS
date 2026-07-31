@@ -1,0 +1,24 @@
+# ============================================================
+# Dockerfile.api — واجهة API الرئيسية
+# ============================================================
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# تثبيت الحزم النظامية
+RUN apt-get update && apt-get install -y \
+    gcc \
+    g++ \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# نسخ requirements وتثبيتها
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# نسخ المشروع
+COPY . .
+
+EXPOSE 8000
+
+CMD ["uvicorn", "api.server:app", "--host", "0.0.0.0", "--port", "8000"]

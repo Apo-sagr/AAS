@@ -1,0 +1,190 @@
+# ============================================================
+# Manus AI Clone v2.0 — جميع التبعيات المطلوبة (محدّث)
+# ============================================================
+
+# --- النواة الأساسية: LangGraph + LangChain ---
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-anthropic>=0.2.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# --- نهج CodeAct ---
+langgraph-codeact>=0.0.1
+
+# --- أدوات المتصفح ---
+playwright>=1.48.0
+browser-use>=0.1.20
+
+# --- البحث على الويب ---
+duckduckgo-search>=6.2.0
+tavily-python>=0.5.0
+
+# --- المعرفة والذاكرة ---
+chromadb>=0.5.0
+zep-python>=2.0.0
+mem0ai>=0.1.0
+
+# --- قاعدة المعرفة المحلية الذكية (RAG) المحسّنة ---
+# قارئات الملفات
+pypdf>=4.0.0
+pdfplumber>=0.10.0
+python-docx>=1.1.0
+
+# نماذج Embedding محلية (تدعم العربية)
+sentence-transformers>=3.0.0
+accelerate>=0.30.0
+
+# إعادة ترتيب النتائج
+rank-bm25>=0.2.2
+
+# رفع الملفات عبر FastAPI
+python-multipart>=0.0.9
+
+# --- العمارة متعددة الوكلاء ---
+crewai>=0.70.0
+
+# --- واجهة API ---
+fastapi>=0.115.0
+uvicorn>=0.32.0
+websockets>=13.0
+pydantic>=2.9.0
+
+# --- واجهات المستخدم ---
+streamlit>=1.40.0
+chainlit>=1.2.0
+
+# --- قواعد البيانات ---
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
+
+# --- التخزين المؤقت ---
+redis>=5.0.0
+
+# --- النماذج المحلية ---
+vllm>=0.6.0
+ollama>=0.4.0
+litellm>=1.40.0
+
+# --- أدوات مساعدة ---
+aiofiles>=24.1.0
+pexpect>=4.9.0
+python-dotenv>=1.0.1
+httpx>=0.27.0
+tiktoken>=0.8.0
+beautifulsoup4>=4.12.0
+markdown>=3.7
+
+# --- الإنتاجية والتواصل (جديد) ---
+yagmail>=0.15.0
+python-telegram-bot>=21.0.0
+slack-sdk>=3.30.0
+PyGithub>=2.0.0
+
+# --- البيانات والتحليل (جديد) ---
+pandas>=2.2.0
+polars>=0.20.0
+plotly>=5.20.0
+openpyxl>=3.1.0
+seaborn>=0.13.0
+
+# --- الوسائط المتعددة (جديد) ---
+faster-whisper>=1.0.0
+PaddleOCR>=2.8.0
+paddlepaddle>=2.6.0
+
+# --- مراقبة وتتبع (جديد) ---
+langfuse>=2.50.0
+
+# --- قفل المجلد ---
+lockfile>=0.12.0
+
+# ============================================================
+# أدوات الأمن السيبراني (Security Tools Dependencies)
+# ============================================================
+
+# --- تحليل ثابت (Static Analysis / SAST) ---
+bandit>=1.7.7
+pip-audit>=2.7.0
+safety>=3.0.0
+
+# --- فحص الأسرار (Secret Scanning) ---
+detect-secrets>=1.4.0
+
+# --- شبكة وفحص الاختراق (Network / Pentest) ---
+python-nmap>=0.7.1
+dnspython>=2.5.0
+
+# --- تحليل الثنائيات (Binary Analysis) ---
+pyelftools>=0.29
+capstone>=5.0.1
+
+# --- Frida (التشغيل الديناميكي / Dynamic Instrumentation) ---
+frida>=16.1.0
+frida-tools>=12.4.0
+
+# --- MCP (Model Context Protocol) ---
+mcp>=1.0.0
+
+# --- اختبار ---
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# ============================================================
+# الأدوات الجديدة v2.0 (New Tools Dependencies)
+# ============================================================
+
+# --- YouTube (استخراج النصوص) ---
+youtube-transcript-api>=0.6.2
+
+# --- الرؤية الحاسوبية (Vision / VLM) ---
+# تستخدم LM Studio لتشغيل نماذج الرؤية محلياً (Qwen2.5-VL / LLaVA)
+Pillow>=10.0.0
+
+# --- تحويل النص إلى صوت (TTS) ---
+gTTS>=2.5.0
+soundfile>=0.12.0
+# kokoro-onnx: تثبيت اختياري — pip install kokoro-onnx
+# piper-tts: تثبيت اختياري — pip install piper-tts
+
+# --- Notion ---
+notion-client>=2.2.0
+
+# --- Google Calendar ---
+google-api-python-client>=2.140.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+
+# --- Excel / CSV متقدم ---
+# ملاحظة: pandas و openpyxl موجودان بالفعل أعلاه
+xlrd>=2.0.1
+tables>=3.9.0
+
+# --- الإحصاء المتقدم ---
+scipy>=1.13.0
+numpy>=1.26.0
+
+# --- تقييم RAG ---
+ragas>=0.1.0
+datasets>=2.20.0
+
+# --- البحث العميق ---
+gpt-researcher>=0.5.0
+
+# ============================================================
+# ملاحظة: بعض الحزم اختيارية
+# ============================================================
+# - paddlepaddle: مطلوب فقط لاستخدام OCR
+# - faster-whisper: مطلوب فقط لتحويل الصوت لنص
+# - redis: مطلوب فقط للتخزين المؤقت المتقدم
+# - mem0ai: مطلوب فقط للذاكرة طويلة الأمد المتقدمة
+# - chainlit: مطلوب فقط لواجهة Chainlit
+# - qdrant-client: مطلوب لـ Qdrant vector store (اختياري)
+# - gpt-researcher: مطلوب فقط للبحث العميق (اختياري)
+# - kokoro-onnx: مطلوب فقط لتحويل النص للصوت عالي الجودة (اختياري)
+# - notion-client: مطلوب فقط لتكامل Notion (اختياري)
+# - google-api-python-client: مطلوب فقط لتكامل Google Calendar (اختياري)
+# - ragas: مطلوب فقط لتقييم جودة RAG (اختياري)
